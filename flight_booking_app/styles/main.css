@@ -1,0 +1,115 @@
+/* Main CSS for Flight Booking App */
+
+:root {
+    --primary-color: #0052cc;
+    --secondary-color: #00a3e0;
+    --accent-color: #ffb700;
+    --background-color: #f4f7f6;
+    --text-color: #172b4d;
+    --card-bg: #ffffff;
+    --success-color: #36b37e;
+    --error-color: #ff5630;
+}
+
+/* General Resets & Typography */
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text-color);
+    background-color: var(--background-color);
+}
+
+.stApp {
+    background-color: var(--background-color);
+}
+
+/* Custom Card Style */
+.flight-card {
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 15px;
+    border-left: 5px solid var(--primary-color);
+    transition: transform 0.2s;
+}
+
+.flight-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Buttons */
+.stButton > button {
+    background-color: var(--primary-color);
+    color: white;
+    border-radius: 6px;
+    border: none;
+    padding: 10px 24px;
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+.stButton > button:hover {
+    background-color: #003d99;
+    color: white;
+}
+
+.secondary-btn > button {
+    background-color: white;
+    color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+}
+
+/* Headers */
+h1, h2, h3 {
+    color: var(--text-color);
+    font-weight: 700;
+}
+
+/* Progress Bar */
+.progress-container {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    padding: 20px 0;
+}
+
+.step-item {
+    text-align: center;
+    position: relative;
+    flex: 1;
+}
+
+.step-circle {
+    width: 30px;
+    height: 30px;
+    background-color: #dfe1e6;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 10px;
+    font-weight: bold;
+    color: #5e6c84;
+}
+
+.step-active .step-circle {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.step-completed .step-circle {
+    background-color: var(--success-color);
+    color: white;
+}
+
+/* Inputs */
+.stDateInput > div, .stSelectbox > div {
+    border-radius: 6px;
+}
+
+/* Utility Classes */
+.text-primary { color: var(--primary-color); }
+.text-success { color: var(--success-color); }
+.text-bold { font-weight: 600; }
+.flex-between { display: flex; justify-content: space-between; align-items: center; }
